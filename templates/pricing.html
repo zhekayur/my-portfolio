@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+
+{% block title %}Pricing | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <div class="mb-5 fade-in">
+      <h1 class="fw-bold display-5 mb-3">Simple, Transparent Pricing</h1>
+      <p class="lead text-muted" style="max-width: 700px; margin: 0 auto;">
+        Flexible plans designed to fit your project size and complexity. All pricing includes consulting,
+        implementation, and documentation.
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+      <!-- Starter -->
+      <div class="col-lg-4 col-md-6 fade-in">
+        <div class="card border-0 shadow-sm h-100 pricing-card p-4">
+          <div class="card-body">
+            <h5 class="card-title fw-bold text-muted mb-2">Starter</h5>
+            <h3 class="display-6 fw-bold text-primary mb-4">$500<span class="fs-6 text-muted fw-normal">/project</span>
+            </h3>
+            <p class="card-text text-muted mb-4">Best for startups and pilot projects needing essential tracking.</p>
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Tracking audit</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Tag setup (GTM or Launch)</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> 1 Dashboard (Looker Studio)</li>
+              <li class="mb-3 text-muted"><i class="bi bi-dash-circle me-2"></i> Advanced Documentation</li>
+            </ul>
+            <a href="{{ url_for('contact', package='Standard') }}" class="btn btn-outline-primary w-100">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Growth (Popular) -->
+      <div class="col-lg-4 col-md-6 fade-in">
+        <div class="card shadow h-100 pricing-card popular p-4 bg-white">
+          <div class="pricing-badge">MOST POPULAR</div>
+          <div class="card-body">
+            <h5 class="card-title fw-bold text-primary mb-2">Growth</h5>
+            <h3 class="display-5 fw-bold text-dark mb-4">$1,200<span class="fs-6 text-muted fw-normal">/project</span>
+            </h3>
+            <p class="card-text text-muted mb-4">Ideal for businesses with active data needs and scaling traffic.</p>
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> <strong>Everything in Starter</strong>
+              </li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Multi-page & SPA tracking</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> GA4 or Adobe Analytics</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> BigQuery automation</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> 2 Custom Dashboards</li>
+            </ul>
+            <a href="{{ url_for('contact', package='Growth') }}" class="btn btn-primary w-100 py-2">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="col-lg-4 col-md-6 fade-in">
+        <div class="card border-0 shadow-sm h-100 pricing-card p-4">
+          <div class="card-body">
+            <h5 class="card-title fw-bold text-muted mb-2">Enterprise</h5>
+            <h3 class="display-6 fw-bold text-primary mb-4">$3,000<span
+                class="fs-6 text-muted fw-normal">/project</span></h3>
+            <p class="card-text text-muted mb-4">For complex systems, large teams, and strict compliance needs.</p>
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> <strong>Everything in Growth</strong>
+              </li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Full tracking design + deployment</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> dbt, GCS, Firestore pipelines</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Power BI / Domo Dashboards</li>
+              <li class="mb-3"><i class="bi bi-check-circle-fill check-icon"></i> Priority Support & Training</li>
+            </ul>
+            <a href="{{ url_for('contact', package='Enterprise') }}" class="btn btn-outline-primary w-100">Contact
+              Sales</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5 pt-4 fade-in">
+      <p class="mb-3 text-muted">Need a custom solution? I offer tailored quotes for unique requirements.</p>
+      <a href="{{ url_for('contact', package='Custom') }}" class="btn btn-link text-decoration-none fw-bold">Request a
+        Custom Quote <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+{% endblock %}

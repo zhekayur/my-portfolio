@@ -1,0 +1,229 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content fade-in">
+    <h1 class="hero-title fw-bold mb-4">Data-Driven Growth <br> & Engineering</h1>
+    <p class="lead mb-5 text-light opacity-75 fs-4" style="max-width: 800px; margin: 0 auto;">
+      Transforming raw data into actionable insights with advanced analytics, automation, and custom cloud solutions.
+    </p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg px-5">Get Started</a>
+      <a href="#experience" class="btn btn-outline-light btn-lg px-5">My Journey</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="py-5 bg-white">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 fade-in">
+        <img src="{{ url_for('static', filename='img/avatar-yevhen.jpg') }}" alt="Yevhen Yurkevych"
+          class="img-fluid rounded-4 shadow-lg w-75 mx-auto d-block">
+      </div>
+      <div class="col-lg-6 fade-in">
+        <h5 class="text-primary fw-bold text-uppercase mb-3">About Me</h5>
+        <h2 class="fw-bold display-6 mb-4">Master's in Economics & Data Expert</h2>
+        <p class="text-muted lead mb-4">
+          I am a highly motivated Data Analyst with a passion for turning complex datasets into strategic business
+          decisions. My main goal is to help businesses make data-driven decisions and improve their bottom line
+        </p>
+        <p class="text-muted mb-4">
+          With a Master's in Economics and deep technical expertise, I bridge the gap between business goals and
+          engineering reality.
+          Whether it's building ETL pipelines in GCP, designing tracking strategies for SPAs, or visualizing KPIs in
+          Power BI, I deliver
+          clean, reliable, and scalable solutions.
+        </p>
+        <div class="d-flex gap-3">
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Problem Solver</span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Detail Oriented</span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Communication </span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Troubleshooting </span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Leadership</span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+            <span class="fw-bold">Teamwork</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Toolkit -->
+<section class="py-5 bg-light">
+  <div class="container py-5">
+    <div class="text-center mb-5 fade-in">
+      <h5 class="text-primary fw-bold text-uppercase mb-3">My Toolkit</h5>
+      <h2 class="fw-bold display-6">Technical Expertise</h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Analytics -->
+      <div class="col-md-4 fade-in">
+        <div class="skill-category shadow-sm">
+          <div class="text-center mb-4">
+            <i class="bi bi-graph-up-arrow text-primary fs-1"></i>
+            <h4 class="fw-bold mt-3">Web Analytics</h4>
+          </div>
+          <div class="d-flex flex-wrap justify-content-center">
+            <span class="skill-tag">GA4 (360)</span>
+            <span class="skill-tag">Adobe Analytics</span>
+            <span class="skill-tag">GTM & sGTM</span>
+            <span class="skill-tag">Adobe Launch</span>
+            <span class="skill-tag">Firebase</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Data Engineering -->
+      <div class="col-md-4 fade-in">
+        <div class="skill-category shadow-sm">
+          <div class="text-center mb-4">
+            <i class="bi bi-server text-primary fs-1"></i>
+            <h4 class="fw-bold mt-3">Data Engineering</h4>
+          </div>
+          <div class="d-flex flex-wrap justify-content-center">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">BigQuery</span>
+            <span class="skill-tag">GCP</span>
+            <span class="skill-tag">Snowflake</span>
+            <span class="skill-tag">Pandas/Numpy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visualization -->
+      <div class="col-md-4 fade-in">
+        <div class="skill-category shadow-sm">
+          <div class="text-center mb-4">
+            <i class="bi bi-pie-chart text-primary fs-1"></i>
+            <h4 class="fw-bold mt-3">Visualization</h4>
+          </div>
+          <div class="d-flex flex-wrap justify-content-center">
+            <span class="skill-tag">Looker Studio</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">DOMO</span>
+            <span class="skill-tag">Matplotlib</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Timeline -->
+<section id="experience" class="py-5 bg-white">
+  <div class="container py-5">
+    <div class="text-center mb-5 fade-in">
+      <h5 class="text-primary fw-bold text-uppercase mb-3">Experience</h5>
+      <h2 class="fw-bold display-6">Professional Journey</h2>
+    </div>
+
+    <div class="timeline">
+      <!-- Verisk -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Mar 2025 - Present</div>
+        <div class="timeline-content">
+          <h4 class="fw-bold text-primary">Senior Web Analyst</h4>
+          <h6 class="fw-bold mb-3">Verisk Analytics</h6>
+          <p class="text-muted mb-0">
+            Transforming complex web data into strategic insights using Adobe Analytics and DOMO.
+            Building custom JavaScript tracking solutions and collaborating with developers on technical
+            implementations.
+          </p>
+        </div>
+      </div>
+
+      <!-- IG Group -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">May 2024 - Mar 2025</div>
+        <div class="timeline-content">
+          <h4 class="fw-bold text-primary">Web Analyst</h4>
+          <h6 class="fw-bold mb-3">IG Group</h6>
+          <p class="text-muted mb-0">
+            Optimized website performance using GA360, GTM, and BigQuery.
+            Created interactive dashboards in Looker and Power BI to drive data-driven decision-making.
+          </p>
+        </div>
+      </div>
+
+      <!-- Exceedios -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Feb 2024 - Oct 2024</div>
+        <div class="timeline-content">
+          <h4 class="fw-bold text-primary">Advertising Media Buyer</h4>
+          <h6 class="fw-bold mb-3">Exceedios (Freelance)</h6>
+          <p class="text-muted mb-0">
+            Maximized ROI through Google Ads and Analytics strategies.
+            Optimized Shopify e-commerce operations and managed large-scale advertising budgets.
+          </p>
+        </div>
+      </div>
+
+      <!-- VeAn Tattoo -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Sep 2023 - May 2024</div>
+        <div class="timeline-content">
+          <h4 class="fw-bold text-primary">Head of Digital Advertising</h4>
+          <h6 class="fw-bold mb-3">VeAn Tattoo</h6>
+          <p class="text-muted mb-0">
+            Led a marketing team to craft innovative strategies.
+            Analyzed trends using Looker and PostgreSQL, and optimized campaigns via GTM and GCP.
+          </p>
+        </div>
+      </div>
+
+      <!-- Majorel -->
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Feb 2019 - Oct 2023</div>
+        <div class="timeline-content">
+          <h4 class="fw-bold text-primary">Senior Subject Matter Expert</h4>
+          <h6 class="fw-bold mb-3">Majorel</h6>
+          <p class="text-muted mb-0">
+            Provided advanced troubleshooting for Google Analytics and GTM.
+            Led projects and trained agents on Google Ads and technical tools.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-light">
+  <div class="container py-5 text-center fade-in">
+    <h2 class="fw-bold mb-4">Ready to Scale Your Business?</h2>
+    <p class="text-muted mb-5">Let's discuss how we can help you achieve your goals through data and technology.</p>
+    <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">Contact Me</a>
+  </div>
+</section>
+{% endblock %}

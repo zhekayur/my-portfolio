@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+
+{% block title %}Our Team | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container text-center">
+    <div class="mb-5 fade-in">
+      <h1 class="fw-bold display-5 mb-3">Who You’ll Work With</h1>
+      <p class="lead text-muted" style="max-width: 700px; margin: 0 auto;">
+        Experienced, focused, and passionate about building reliable data systems that work at scale.
+      </p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+      <!-- Yevhen -->
+      <div class="col-md-5 col-lg-4 fade-in">
+        <div class="card border-0 shadow-sm h-100 team-card p-4">
+          <div class="card-body">
+            <img src="{{ url_for('static', filename='img/avatar-yevhen.jpg') }}" alt="Yevhen Yurkevych"
+              class="shadow-sm">
+            <h4 class="card-title fw-bold mb-1">Yevhen Yurkevych</h4>
+            <p class="text-primary fw-bold mb-3">Technical Web Analyst & Data Engineer</p>
+            <p class="card-text text-muted small mb-4">Expert in GA4, GTM, Adobe Launch, GCP, BigQuery, dbt, Looker
+              Studio, Power BI, and Python for clean end-to-end data solutions.</p>
+
+            <div class="d-flex justify-content-center mb-4">
+              <a href="https://t.me/zheka_yur" class="social-link"><i class="bi bi-telegram"></i></a>
+              <a href="https://www.linkedin.com/in/yevhen-yurkevych-bb6ab9253/" class="social-link"><i
+                  class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/zhekayur" class="social-link"><i class="bi bi-github"></i></a>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <span class="badge bg-light text-dark border">Python</span>
+              <span class="badge bg-light text-dark border">GCP</span>
+              <span class="badge bg-light text-dark border">GA4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collaborators -->
+      <div class="col-md-5 col-lg-4 fade-in">
+        <div class="card border-0 shadow-sm h-100 team-card p-4">
+          <div class="card-body">
+            <img src="{{ url_for('static', filename='img/avatar-collab.png') }}" alt="Collaborators" class="shadow-sm">
+            <h4 class="card-title fw-bold mb-1">Collaborators</h4>
+            <p class="text-primary fw-bold mb-3">Specialized Experts</p>
+            <p class="card-text text-muted small mb-4">Depending on project scale, I bring in vetted experts to assist
+              with UX design, complex data pipelines, or advanced prompt engineering.</p>
+
+            <div class="d-flex justify-content-center mb-4">
+              <span class="text-muted small"><i class="bi bi-people-fill me-2"></i>Scalable Team</span>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <span class="badge bg-light text-dark border">UI/UX</span>
+              <span class="badge bg-light text-dark border">DevOps</span>
+              <span class="badge bg-light text-dark border">AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock %}

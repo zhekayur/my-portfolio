@@ -1,0 +1,105 @@
+{% extends 'base.html' %}
+
+{% block title %}Case Studies | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<section class="bg-light py-5">
+  <div class="container">
+    <div class="text-center mb-5 fade-in">
+      <h1 class="fw-bold display-5 mb-3">Case Studies</h1>
+      <p class="lead text-muted" style="max-width: 700px; margin: 0 auto;">
+        Real-world examples of how I’ve helped businesses track better, automate more, and see results.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Case Study 1 -->
+      <div class="col-md-6 fade-in">
+        <div class="card h-100 shadow-sm case-study-card">
+          <img src="{{ url_for('static', filename='img/case-study-1.png') }}" class="card-img-top"
+            alt="Adobe Launch Tracking">
+          <div class="card-body p-4">
+            <div class="mb-3">
+              <span class="badge-tech">Adobe Launch</span>
+              <span class="badge-tech">JavaScript</span>
+              <span class="badge-tech">SPA</span>
+            </div>
+            <h4 class="card-title fw-bold mb-3">Adobe Launch: SPA Tracking Migration</h4>
+            <p class="card-text text-muted mb-4">Migrated legacy tracking into Adobe Launch for a Single Page
+              Application. Built custom event listeners to handle modals, filters, and dynamic routing.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-success fw-bold"><i class="bi bi-graph-up-arrow me-1"></i> +99% accuracy</span>
+              <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 2 -->
+      <div class="col-md-6 fade-in">
+        <div class="card h-100 shadow-sm case-study-card">
+          <img src="{{ url_for('static', filename='img/case-study-1.png') }}" class="card-img-top"
+            alt="BigQuery Pipeline">
+          <div class="card-body p-4">
+            <div class="mb-3">
+              <span class="badge-tech">BigQuery</span>
+              <span class="badge-tech">Python</span>
+              <span class="badge-tech">Looker Studio</span>
+            </div>
+            <h4 class="card-title fw-bold mb-3">BigQuery + Looker Studio Pipeline</h4>
+            <p class="card-text text-muted mb-4">Built an ETL pipeline to ingest raw `.tsv.gz` Adobe logs into BigQuery
+              and visualize filtered KPIs in Looker Studio — refreshed daily via Cloud Functions.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-info fw-bold"><i class="bi bi-people me-1"></i> 20K+ sessions daily</span>
+              <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="col-md-6 fade-in">
+        <div class="card h-100 shadow-sm case-study-card">
+          <img src="{{ url_for('static', filename='img/case-study-1.png') }}" class="card-img-top" alt="GTM Tracking">
+          <div class="card-body p-4">
+            <div class="mb-3">
+              <span class="badge-tech">GTM</span>
+              <span class="badge-tech">HTML/CSS</span>
+              <span class="badge-tech">Privacy</span>
+            </div>
+            <h4 class="card-title fw-bold mb-3">GTM: Complex Form + Modal Tracking</h4>
+            <p class="card-text text-muted mb-4">Implemented GTM click listeners for nested forms inside dynamic modals.
+              Configured triggers to fire only when valid interactions occurred.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-warning fw-bold"><i class="bi bi-shield-check me-1"></i> CMP Compliant</span>
+              <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 4 -->
+      <div class="col-md-6 fade-in">
+        <div class="card h-100 shadow-sm case-study-card">
+          <img src="{{ url_for('static', filename='img/case-study-1.png') }}" class="card-img-top" alt="Domo Connector">
+          <div class="card-body p-4">
+            <div class="mb-3">
+              <span class="badge-tech">Domo</span>
+              <span class="badge-tech">Adobe Analytics</span>
+              <span class="badge-tech">SQL</span>
+            </div>
+            <h4 class="card-title fw-bold mb-3">Domo Connector: Adobe to Dashboard</h4>
+            <p class="card-text text-muted mb-4">Set up Adobe Analytics raw data connector to Domo. Optimized joins
+              between lookup tables and structured KPIs for stakeholder dashboards.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-dark fw-bold"><i class="bi bi-clock-history me-1"></i> Real-time data</span>
+              <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}
