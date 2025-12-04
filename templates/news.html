@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}News & Insights | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light">
+    <div class="container py-5">
+        <div class="text-center mb-5 fade-in">
+            <h1 class="fw-bold display-5 mb-3">News & Insights</h1>
+            <p class="lead text-muted" style="max-width: 700px; margin: 0 auto;">
+                Latest updates, industry trends, and case studies from my work in data analytics and
+                engineering.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            {% for slug, article in articles.items() %}
+            <div class="col-md-6 col-lg-4 fade-in">
+                <div class="card h-100 shadow-sm border-0">
+                    {% if article.image %}
+                    <img src="{{ url_for('static', filename='img/' + article.image) }}" class="card-img-top"
+                        alt="{{ article.title }}" style="height: 200px; object-fit: cover;">
+                    {% endif %}
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2">{{
+                                article.category }}</span>
+                            <span class="text-muted ms-2 small">{{ article.date }}</span>
+                        </div>
+                        <h4 class="card-title fw-bold mb-3">{{ article.title }}</h4>
+                        <p class="card-text text-muted mb-4 flex-grow-1">
+                            {{ article.summary }}
+                        </p>
+                        <a href="{{ url_for('article', slug=slug) }}"
+                            class="btn btn-outline-primary stretched-link mt-auto">Read More</a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

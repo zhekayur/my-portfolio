@@ -37,6 +37,25 @@ def terms_of_service():
 def services():
     return render_template('services.html')
 
+from data import get_articles
+
+# ... (rest of imports)
+
+# ...
+
+@app.route('/news')
+def news():
+    articles = get_articles()
+    return render_template('news.html', articles=articles)
+
+@app.route('/news/<slug>')
+def article(slug):
+    articles = get_articles()
+    article = articles.get(slug)
+    if not article:
+        return render_template('404.html'), 404
+    return render_template('article.html', article=article)
+
 @app.route('/contact', methods=['GET', 'POST'])
 def contact():
     if request.method == 'POST':
