@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}{{ article.title }} | Yevhen Yurkevych{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-white">
+    <div class="container py-5">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb" class="mb-4 fade-in">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{{ url_for('news') }}">News</a></li>
+                <li class="breadcrumb-item active" aria-current="page">{{ article.title }}</li>
+            </ol>
+        </nav>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8 fade-in">
+                <!-- Header -->
+                <div class="mb-4">
+                    <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-3">{{ article.category
+                        }}</span>
+                    <h1 class="fw-bold display-5 mb-3">{{ article.title }}</h1>
+                    <div class="text-muted d-flex align-items-center">
+                        <i class="bi bi-calendar3 me-2"></i> {{ article.date }}
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                {% if article.image %}
+                <div class="mb-5">
+                    <img src="{{ url_for('static', filename='img/' + article.image) }}" alt="{{ article.title }}"
+                        class="img-fluid rounded-4 shadow-sm w-100">
+                </div>
+                {% endif %}
+
+                <!-- Content -->
+                <article class="blog-content mb-5">
+                    {{ article.content | safe }}
+                </article>
+
+                <!-- Tags -->
+                <div class="mb-5 border-top pt-4">
+                    <h5 class="fw-bold mb-3">Tags</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        {% for tag in article.tags %}
+                        <span class="badge bg-light text-dark border p-2">{{ tag }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <!-- Share / CTA -->
+                <div class="card bg-light border-0 p-4 rounded-4 text-center">
+                    <h4 class="fw-bold mb-3">Need help with this?</h4>
+                    <p class="text-muted mb-4">I specialize in implementing these exact solutions. Let's discuss how to
+                        apply this to your business.</p>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary px-4 py-2">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

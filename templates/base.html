@@ -8,6 +8,10 @@
   <meta name="description"
     content="Expert data analytics, engineering, and automation services. Helping businesses grow with GA4, Python, and Cloud Solutions.">
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}?v=2">
+  <link rel="shortcut icon" href="{{ url_for('static', filename='img/favicon.png') }}?v=2">
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yevhenyurkevych.com/">
@@ -69,6 +73,7 @@
           <li class="nav-item"><a class="nav-link" href="{{ url_for('home') }}">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="{{ url_for('case_studies') }}">Case Studies</a></li>
           <li class="nav-item"><a class="nav-link" href="{{ url_for('pricing') }}">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ url_for('news') }}">News</a></li>
           <li class="nav-item"><a class="nav-link" href="{{ url_for('our_team') }}">Our Team</a></li>
           <li class="nav-item"><a class="nav-link" href="{{ url_for('contact') }}">Contact</a></li>
         </ul>
@@ -160,6 +165,7 @@
             <li><a href="{{ url_for('home') }}">Home</a></li>
             <li><a href="{{ url_for('case_studies') }}">Case Studies</a></li>
             <li><a href="{{ url_for('our_team') }}">Our Team</a></li>
+            <li><a href="{{ url_for('news') }}">News</a></li>
             <li><a href="{{ url_for('terms_of_service') }}">Privacy Policy</a></li>
             <li><a href="{{ url_for('pricing') }}">Pricing</a></li>
             <li><a href="{{ url_for('contact') }}">Contact</a></li>
